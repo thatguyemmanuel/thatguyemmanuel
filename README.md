@@ -1,110 +1,21 @@
-<div align="center">
+# 💫 About Me:
+## 👋 About Me<br><br>Hi, I'm a Computer Science student at Crawford University, Nigeria, passionate about technology, innovation, and building solutions to real-world problems.<br><br>I'm on a journey to become a **Full-Stack Developer**, with a growing interest in **Artificial Intelligence, UI/UX Design, and AI-powered applications**.<br><br>### 🚀 What I'm Interested In<br>- 💻 Full-Stack Web Development<br>- 🤖 Artificial Intelligence and Machine Learning<br>- 🎨 UI/UX and Product Design<br>- 🧩 Building practical solutions to everyday problems<br><br>### 🌱 What I'm Currently Doing<br>- Strengthening my programming and problem-solving skills.<br>- Exploring Python and AI development.<br>- Learning Git and GitHub for version control and collaboration.<br>- Working on projects that help me turn ideas into practical solutions.<br><br>### 🎯 My Approach<br>I believe in learning by doing. I'm more interested in understanding how technology works, experimenting with ideas, and building useful projects than simply collecting certificates.<br><br>I'm constantly learning, applying what I learn, and sharing my progress along the way.<br><br>### 🤝 Let's Connect<br>I'm open to learning opportunities, collaborations, and connecting with people who are passionate about technology and innovation.<br><br>**Learning. Building. Improving.**
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · thatguyemmanuel</sub></p>
-<h1>Emmanuel Idongesit Sunday</h1>
-<h2>Backend or systems engineer</h2>
-<p>Product-minded Python &amp; AI developer. Turning ideas into efficient software. Eager to learn &amp; collaborate.</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Ogun State, Nigeria</sub></p>
-<p><a href="https://github.com/thatguyemmanuel">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/247619291?u=f66096baccf51160a6517247c5cd1583485511f1&amp;v=4" width="180" alt="Emmanuel Idongesit Sunday GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
 
-<h2>What teams can evaluate quickly</h2>
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/sundayemmanuelidongesit) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/emmanueliso371) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@EmmanuelSu50821) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:emmanueliso371@gmail.com) 
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Python</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>6 contributions · 1 active days</p></td>
-</tr>
-</table>
+# 💻 Tech Stack:
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=thatguyemmanuel&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=thatguyemmanuel&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=thatguyemmanuel&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-<p><sub>Product-minded Python &amp; AI developer. Turning ideas into efficient software. Eager to learn &amp; collaborate.</sub></p>
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
-<h2>Proof at a glance</h2>
+---
+[![](https://komarev.com/ghpvc/?username=thatguyemmanuel&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>6</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Emmanuel Idongesit Sunday GitHub proof metrics" />
-</picture>
-</p>
-
-<h2>Selected work</h2>
-
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&repos=thatguyemmanuel%2Fthatguyemmanuel%2Cthatguyemmanuel%2Fengr-MaryKay-s-Github-Class1%2Cthatguyemmanuel%2Fcsc-301-assignment&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&repos=thatguyemmanuel%2Fthatguyemmanuel%2Cthatguyemmanuel%2Fengr-MaryKay-s-Github-Class1%2Cthatguyemmanuel%2Fcsc-301-assignment&v=recruiter-projects-1&mode=dark" width="100%" alt="Emmanuel Idongesit Sunday selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/thatguyemmanuel/thatguyemmanuel">thatguyemmanuel</a></h3>
-<p>A selected public project.</p>
-<p><sub>⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/thatguyemmanuel/thatguyemmanuel">Read the repository →</a></p>
-</td>
-</tr>
-</table>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/thatguyemmanuel/engr-MaryKay-s-Github-Class1">engr-MaryKay-s-Github-Class1</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/thatguyemmanuel/csc-301-assignment">csc-301-assignment</a></h3><p>A selected public project.</p><p><sub>Python · ⭐ 0</sub></p></td>
-</tr>
-</table>
-
-<h2>Technical toolkit</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Emmanuel Idongesit Sunday technology stack" />
-</picture>
-</p>
-
-<table width="100%">
-<tr>
-<td width="100%" align="center"><strong>Python</strong><br /><sub>100% of public code</sub></td>
-</tr>
-</table>
-
-<h2>Consistency signal</h2>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=thatguyemmanuel&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F247619291%3Fu%3Df66096baccf51160a6517247c5cd1583485511f1%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Emmanuel Idongesit Sunday contribution activity" />
-</picture>
-</p>
-
-<hr />
-
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/thatguyemmanuel">GitHub</a></td>
-</tr>
-</table>
-
-<p align="center"><sub>Emmanuel Idongesit Sunday · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
